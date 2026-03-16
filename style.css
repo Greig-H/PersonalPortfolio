@@ -228,14 +228,14 @@ body {
   overflow: hidden;
   background-color: #008080; /* classic teal */
 
-  /* Add your name in the bottom-right */
+
   background-image: linear-gradient(to top right transparent 0%, transparent 0%), 
                     url(''); /* leave empty, we just use text overlay */
   position: relative;
   font-family: VT323, monospace;
 }
 
-/* Pseudo-element for subtle watermark */
+/* Pseudo-element for my name watermark */
 body::after {
   content: "Greig Houston";
   position: absolute;
@@ -243,7 +243,7 @@ body::after {
   right: 20px;
   font-size: 48px; /* adjust size */
   color: rgba(255, 255, 255, 0.1); /* very faint */
-  pointer-events: none; /* won’t interfere with clicks */
+  pointer-events: none; 
   user-select: none;
 }
 
@@ -252,7 +252,7 @@ body::after {
 ========================= */
 @media (max-width: 768px) {
   body {
-    overflow: auto; /* allow scrolling on mobile */
+    overflow: auto; 
   }
 
   .desktop {
@@ -319,7 +319,7 @@ body::after {
     right: 10px;
   }
 
-  /* Specific for About/Notepad window on mobile */
+  /*some reason notepad wont conform*/
   #aboutWindow .notepad-content {
     height: 50vh; /* More reasonable height for mobile */
   }
@@ -376,4 +376,4 @@ body::after {
   border: none;
   border-top: 1px solid #999;
   margin: 5px 0;
-}
+}}
