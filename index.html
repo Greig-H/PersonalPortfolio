@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Greig OS v1.0</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Desktop -->
+  <main class="desktop">
+
+    <!-- Desktop Icons -->
+    <div class="desktop-icons">
+      <button class="icon" data-window="aboutWindow">
+        <img src="Assets/About.png" alt="About Icon">
+        <span>About.exe</span>
+      </button>
+
+      <button class="icon" data-window="projectsWindow">
+        <img src="Assets/Windows_95_FOLDER.png" alt="Projects Icon">
+        <span>Projects.exe</span>
+      </button>
+
+      <button class="icon" data-window="skillsWindow">
+        <img src="Assets/Skills.png" alt="Skills Icon">
+        <span>Skills.exe</span>
+      </button>
+
+      <button class="icon" data-window="contactWindow">
+        <img src="Assets/17159-48x48x0.png" alt="Contact Icon">
+        <span>Contact.exe</span>
+      </button>
+    </div>
+
+    <!-- Windows Container -->
+    <section class="windows">
+
+<!-- About Window -->
+<section class="window hidden" id="aboutWindow">
+  <header class="title-bar">
+    <span>About - Notepad</span>
+    <div class="window-controls">
+      <button class="close-btn">X</button>
+    </div>
+  </header>
+
+  <div class="menu-bar">
+    <span>File</span>
+    <span>Edit</span>
+    <span>Help</span>
+  </div>
+
+  <div class="notepad-content">
+    Greig Houston<br>
+    Software Engineering Student<br>
+    <br>
+    Focused on building scalable systems and modern web applications.<br>
+    <br>
+    Currently working on:<br>
+    - Sports session management platform<br>
+    - Personal Portfolio Website<br>
+    <br>
+    Goal:<br>
+    To build production-grade systems with clean architecture.
+  </div>
+</section>
+
+      <!-- Projects Window -->
+      <section class="window hidden" id="projectsWindow">
+        <header class="title-bar">
+          <span>Projects.exe</span>
+          <div class="window-controls">
+            <button class="close-btn">X</button>
+          </div>
+        </header>
+        <div class="window-content">
+          <article class="project">
+            <h2>Sports Session Manager</h2>
+            <p>Web application for coaches to manage training sessions and clubs.</p>
+            <p><strong>Tech:</strong> HTML, JavaScript, SupaBase, Node.js</p>
+            <a href="https://github.com/Greig-H/TMS">View Project</a>
+          </article>
+
+          <article class="project">
+            <h2>Personal Portfolio</h2>
+            <p>Simple interface that displays my projects(you are currently viewing :) ).</p>
+            <p><strong>Tech:</strong> HTML, CSS, JavaScript.</p>
+            <a href="https://github.com/Greig-H/cloud-deployment-dashboard">View Project</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills Window -->
+      <section class="window hidden" id="skillsWindow">
+        <header class="title-bar">
+          <span>Skills.exe</span>
+          <div class="window-controls">
+            <button class="close-btn">X</button>
+          </div>
+        </header>
+        <div class="window-content">
+          <ul>
+            <li>HTML / CSS / JavaScript</li>
+            <li>C#</li>
+            <li>Java</li>
+            <li>Azure Fundamentals</li>
+            <li>AWS Cloud Operations</li>
+            <li>Git / GitHub</li>
+            <li>SQL</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact Window -->
+      <section class="window hidden" id="contactWindow">
+        <header class="title-bar">
+          <span>Contact.exe</span>
+          <div class="window-controls">
+            <button class="close-btn">X</button>
+          </div>
+        </header>
+        <div class="window-content">
+          <p>Email: greighazard@gmail.com</p>
+          <p>GitHub: github.com/Greig-H</p>
+          <p>LinkedIn: linkedin.com/in/Greig-Houston</p>
+          <p>Phone: (256) 779-434909</p>
+        </div>
+      </section>
+
+    </section>
+
+  </main>
+
+  <!-- Taskbar -->
+  <footer class="taskbar">
+    <button class="start-button">
+  <img src="Assets/Windows_95_FLYING_WINDOWS.png" alt="Windows Logo" class="start-icon">
+  <span>Start</span>
+</button>
+    <div class="taskbar-clock">
+      <span id="clock">00:00</span>
+    </div>
+  </footer>
+
+  <!-- Start Menu -->
+  <section class="start-menu hidden">
+    <div class="start-menu-header">Windows 98</div>
+    <ul>
+      <li>Programs</li>
+      <li>Documents</li>
+      <li>Settings</li>
+      <li>Help</li>
+      <li>Run...</li>
+      <li><hr></li>
+      <li>Shut Down...</li>
+    </ul>
+  </section>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
