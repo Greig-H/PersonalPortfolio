@@ -53,17 +53,21 @@
   </div>
 
   <div class="notepad-content">
-    Greig Houston<br>
-    Software Engineering Student<br>
+    ═════════════════════════════════════════════════════════════════<br>
+    <strong>GREIG HOUSTON</strong><br>
+    Software Engineering Student · Backend & Desktop Development<br>
+    ═════════════════════════════════════════════════════════════════<br>
     <br>
-    Focused on building scalable systems and modern web applications.<br>
+  greighazard@gmail.com  |+256 779 434 909  |Kampala, Uganda<br>
     <br>
-    Currently working on:<br>
-    - Sports session management platform<br>
-    - Personal Portfolio Website<br>
-    <br>
-    Goal:<br>
-    To build production-grade systems with clean architecture.
+    <strong>PROFESSIONAL SUMMARY</strong><br>
+    ─────────────────────────────────────────────────────────────────<br>
+    Software engineering student specialising in backend and desktop<br>
+    development. Proficient in C#, ASP.NET Core, and UWP, with practical<br>
+    experience in database design and full-stack web development.<br>
+    Currently leading a 7-person team to deliver a SACCO management<br>
+    system. Committed to clean architecture, collaborative delivery,<br>
+    and continuous improvement.
   </div>
 </section>
 
@@ -75,19 +79,57 @@
             <button class="close-btn">X</button>
           </div>
         </header>
-        <div class="window-content">
-          <article class="project">
-            <h2>Sports Session Manager</h2>
-            <p>Web application for coaches to manage training sessions and clubs.</p>
-            <p><strong>Tech:</strong> HTML, JavaScript, SupaBase, Node.js</p>
+        
+        <div class="project-tabs">
+          <button class="project-tab active" data-project="0">SACCO System</button>
+          <button class="project-tab" data-project="1">TMS</button>
+          <button class="project-tab" data-project="2">Portfolio</button>
+          <button class="project-tab" data-project="3">Music</button>
+        </div>
+        
+        <div class="window-content projects-container">
+          <article class="project active-project" data-project-index="0">
+            <h2>SACCO Management System</h2>
+            <p><strong>Class Project · Team Lead · 2025 – Present</strong></p>
+            <p>Leading a team of 7 developers to design and build a full-featured Savings and Credit Cooperative management system.</p>
+            <p><strong>Highlights:</strong></p>
+            <ul style="margin-left: 15px;">
+              <li>Architected in C# using UWP</li>
+              <li>Features: member registration, loan processing, savings tracking, transaction history</li>
+              <li>Task delegation, code reviews, sprint planning</li>
+              <li>Core database schema design with integrity constraints</li>
+            </ul>
+            <p><strong>Tech:</strong> C# · UWP · SQL</p>
+          </article>
+
+          <article class="project" data-project-index="1">
+            <h2>Team Management System (TMS)</h2>
+            <p><strong>Personal Project · 2024 – Present</strong></p>
+            <p>Full-stack team and session management application with real-time data updates.</p>
+            <p><strong>Highlights:</strong></p>
+            <ul style="margin-left: 15px;">
+              <li>Designed database schema</li>
+              <li>Integrated real-time Supabase queries for live updates</li>
+              <li>Feature-complete and undergoing final testing</li>
+            </ul>
+            <p><strong>Tech:</strong> HTML · CSS · JavaScript · Supabase</p>
             <a href="https://github.com/Greig-H/TMS">View Project</a>
           </article>
 
-          <article class="project">
-            <h2>Personal Portfolio</h2>
-            <p>Simple interface that displays my projects(you are currently viewing :) ).</p>
-            <p><strong>Tech:</strong> HTML, CSS, JavaScript.</p>
-            <a href="https://github.com/Greig-H/cloud-deployment-dashboard">View Project</a>
+          <article class="project" data-project-index="2">
+            <h2>Developer Portfolio</h2>
+            <p><strong>Personal Project · 2024 – Present</strong></p>
+            <p>Personal portfolio to showcase technical projects and engineering skills.</p>
+            <p>95% complete; actively refining mobile responsiveness and cross-device compatibility.</p>
+            <p><strong>Tech:</strong> HTML · CSS · JavaScript</p>
+          </article>
+
+          <article class="project" data-project-index="3">
+            <h2>Music Production Portfolio</h2>
+            <p><strong>Personal Project · 2024 – Present</strong></p>
+            <p>Dedicated portfolio website for music production work with creative branding and clean technical execution.</p>
+            <p>Demonstrates ability to build client-facing products with real aesthetic and UX requirements.</p>
+            <p><strong>Tech:</strong> HTML · CSS · JavaScript</p>
           </article>
         </div>
       </section>
@@ -101,14 +143,41 @@
           </div>
         </header>
         <div class="window-content">
+          <p><strong>Languages & Frameworks</strong></p>
           <ul>
-            <li>HTML / CSS / JavaScript</li>
             <li>C#</li>
+            <li>ASP.NET Core</li>
+            <li>UWP (Universal Windows Platform)</li>
+            <li>JavaScript</li>
+            <li>HTML5 / CSS3</li>
             <li>Java</li>
+          </ul>
+
+          <p><strong>Database & Backend</strong></p>
+          <ul>
+            <li>SQL</li>
+            <li>Supabase</li>
+            <li>Database Design & Management</li>
+            <li>REST API Design</li>
+          </ul>
+
+          <p><strong>Tools & Practices</strong></p>
+          <ul>
+            <li>Git / GitHub</li>
+            <li>Version Control</li>
+            <li>Team Leadership</li>
+            <li>Agile Methodologies</li>
+            <li>Code Reviews</li>
+            <li>Problem Solving</li>
             <li>Azure Fundamentals</li>
             <li>AWS Cloud Operations</li>
-            <li>Git / GitHub</li>
-            <li>SQL</li>
+          </ul>
+
+          <p><strong>Currently Learning</strong></p>
+          <ul>
+            <li>Advanced ASP.NET Core</li>
+            <li>Cloud Deployment</li>
+            <li>Microservices Architecture</li>
           </ul>
         </div>
       </section>
@@ -159,5 +228,27 @@
   </section>
 
   <script src="javascript.js"></script>
+  <script>
+    // PROJECT TABS FUNCTIONALITY
+    const projectTabs = document.querySelectorAll('.project-tab');
+    const projects = document.querySelectorAll('.project');
+
+    projectTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const projectIndex = tab.getAttribute('data-project');
+        
+        // Remove active class from all tabs and projects
+        projectTabs.forEach(t => t.classList.remove('active'));
+        projects.forEach(p => p.classList.remove('active-project'));
+        
+        // Add active class to clicked tab and corresponding project
+        tab.classList.add('active');
+        const activeProject = document.querySelector(`.project[data-project-index="${projectIndex}"]`);
+        if (activeProject) {
+          activeProject.classList.add('active-project');
+        }
+      });
+    });
+  </script>
 </body>
 </html>
